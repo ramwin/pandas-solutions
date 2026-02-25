@@ -3,5 +3,6 @@
 # SPDX-License-Identifier: MIT
 
 from .matcher import DataFrameMatcher
+from .clipper import IntervalClipper
 
-__all__ = ['DataFrameMatcher']
+__all__ = ['DataFrameMatcher', 'IntervalClipper']
